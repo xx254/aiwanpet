@@ -56,10 +56,10 @@ export default function RootLayout({
               ))}
             </nav>
             <Link
-              href="/#product"
+              href={process.env.STRIPE_SECRET_KEY ? "/#reserve" : "/#product"}
               className="bg-brand text-white text-sm font-medium px-5 py-2.5 rounded-full shadow-soft hover:bg-brand-dark transition-colors"
             >
-              Get Aiwan
+              {process.env.STRIPE_SECRET_KEY ? "Reserve for $10" : "Get Aiwan"}
             </Link>
           </div>
         </header>

@@ -104,20 +104,40 @@ export default function Home() {
                 Aiwan stands over any bowl, reads the tag on your cat&apos;s collar,
                 and opens only for that cat. Everyone else meets a closed door.
               </p>
-              <div className="flex flex-wrap gap-3">
-                <Link
-                  href="/#product"
-                  className="bg-brand text-white font-medium px-7 py-3 rounded-full shadow-soft hover:bg-brand-dark transition-colors"
-                >
-                  See the shield
-                </Link>
-                <Link
-                  href="/#how"
-                  className="bg-white/10 backdrop-blur-sm border border-white/40 text-white font-medium px-7 py-3 rounded-full hover:bg-white hover:text-ink transition-colors"
-                >
-                  How it works
-                </Link>
-              </div>
+              {process.env.STRIPE_SECRET_KEY ? (
+                <>
+                  <p className="text-xl font-semibold mb-3">
+                    Pay $10 today. Get $50 off when we launch.
+                  </p>
+                  <div className="flex flex-wrap items-start gap-3">
+                    <Reserve variant="hero" />
+                    <Link
+                      href="/#how"
+                      className="bg-white/10 backdrop-blur-sm border border-white/40 text-white font-medium px-7 py-3.5 rounded-full hover:bg-white hover:text-ink transition-colors"
+                    >
+                      How it works
+                    </Link>
+                  </div>
+                  <p className="mt-3 text-[13px] text-white/80">
+                    Fully refundable any time before launch. Secure payment by Stripe.
+                  </p>
+                </>
+              ) : (
+                <div className="flex flex-wrap gap-3">
+                  <Link
+                    href="/#product"
+                    className="bg-brand text-white font-medium px-7 py-3 rounded-full shadow-soft hover:bg-brand-dark transition-colors"
+                  >
+                    See the shield
+                  </Link>
+                  <Link
+                    href="/#how"
+                    className="bg-white/10 backdrop-blur-sm border border-white/40 text-white font-medium px-7 py-3 rounded-full hover:bg-white hover:text-ink transition-colors"
+                  >
+                    How it works
+                  </Link>
+                </div>
+              )}
             </Reveal>
           </div>
         </div>

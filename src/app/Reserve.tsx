@@ -3,7 +3,9 @@
 import { useState } from "react";
 
 // "Reserve for $10" button. Starts a Stripe Checkout Session and sends the visitor there.
-export default function Reserve() {
+// variant "hero" is the compact button used on top of the hero photo.
+export default function Reserve({ variant = "section" }: { variant?: "section" | "hero" }) {
+  const hero = variant === "hero";
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
@@ -30,23 +32,25 @@ export default function Reserve() {
   }
 
   return (
-    <div className="w-full max-w-md">
+    <div className={hero ? "" : "w-full max-w-md"}>
       <button
         type="button"
         onClick={onClick}
         disabled={busy}
-        className="w-full bg-brand text-white text-[15px] font-medium px-6 py-3.5 rounded-full hover:bg-brand-dark transition-colors disabled:opacity-60"
+        className={`${hero ? "text-base px-7 py-3.5 shadow-soft" : "w-full text-[15px] px-6 py-3.5"} bg-brand text-white font-medium rounded-full hover:bg-brand-dark transition-colors disabled:opacity-60`}
       >
-        {busy ? "Opening checkout…" : "Reserve yours for $10"}
+        {busy ? "Opening checkout…" : hero ? "Reserve for $10, get $50 off" : "Reserve yours for $10"}
       </button>
       {error && (
-        <p className="mt-2 text-sm text-brand-dark" role="alert">
+        <p className={`mt-2 text-sm ${hero ? "text-white" : "text-brand-dark"}`} role="alert">
           {error}
         </p>
       )}
-      <p className="mt-3 text-[13px] text-muted">
-        Secure payment by Stripe. Fully refundable before launch.
-      </p>
+      {!hero && (
+        <p className="mt-3 text-[13px] text-muted">
+          Secure payment by Stripe. Fully refundable before launch.
+        </p>
+      )}
     </div>
   );
 }
