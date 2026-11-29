@@ -29,7 +29,7 @@ The article warns that if a cat is fed only dog food for a long period, the cons
 
 ### Check the label on both foods
 
-Neither pet's food should be assumed to suit the other. PetMD also points to life stage on the label, such as growth, adult maintenance or all life stages, as something to match to the animal. If you are not sure what your own cat food covers, your vet can tell you.
+Neither pet's food should be assumed to suit the other. PetMD also points to [life stage on the label](/blog/how-to-read-cat-food-label-multi-cat-home), such as growth, adult maintenance or all life stages, as something to match to the animal. If you are not sure what your own cat food covers, your vet can tell you.
 
 ---
 

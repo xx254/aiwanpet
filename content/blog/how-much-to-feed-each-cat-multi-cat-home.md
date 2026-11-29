@@ -53,7 +53,7 @@ For a cat that is already overweight, don't just shrink the scoop. [VCA Animal H
 
 ## Step 2: Turn Calories Into Grams of Your Food
 
-A calorie target means nothing until you know what is in your food. US pet food labels carry this under a "Calorie Content" heading. According to [AAFCO](https://www.aafco.org/consumers/understanding-pet-food/reading-labels/), it is stated in kilocalories per kilogram as fed, and often per can, cup or treat as well.
+A calorie target means nothing until you know what is in your food. [US pet food labels](/blog/how-to-read-cat-food-label-multi-cat-home) carry this under a "Calorie Content" heading. According to [AAFCO](https://www.aafco.org/consumers/understanding-pet-food/reading-labels/), it is stated in kilocalories per kilogram as fed, and often per can, cup or treat as well.
 
 The conversion is one division:
 

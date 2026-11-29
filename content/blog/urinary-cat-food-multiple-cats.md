@@ -131,7 +131,7 @@ Cornell says male cats are at greater risk of urethral obstruction than females,
 
 ### Can my healthy cats eat my other cat's urinary food?
 
-Sometimes. It depends on their age, weight and any medical conditions. Check the label's life stage, since some urinary foods are labelled for adult maintenance only, and ask your vet before switching every cat.
+Sometimes. It depends on their age, weight and any medical conditions. [Check the label's life stage](/blog/how-to-read-cat-food-label-multi-cat-home), since some urinary foods are labelled for adult maintenance only, and ask your vet before switching every cat.
 
 ### What happens if my cat on a urinary diet eats regular food?
 
