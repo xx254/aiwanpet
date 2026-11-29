@@ -1,8 +1,8 @@
-// Creates a Stripe Checkout Session for the $5 pre-sale reservation and returns its URL.
+// Creates a Stripe Checkout Session for the $10 pre-sale reservation and returns its URL.
 // Uses Stripe's REST API directly, so no SDK dependency is needed.
 // Needs STRIPE_SECRET_KEY (test key sk_test_… while testing, live key sk_live_… to take real money).
 
-const PRICE_CENTS = 500;
+const PRICE_CENTS = 1000;
 
 export async function POST(request: Request) {
   const key = process.env.STRIPE_SECRET_KEY;
@@ -30,7 +30,7 @@ export async function POST(request: Request) {
   form.set("line_items[0][price_data][product_data][name]", "Aiwan shield pre-sale reservation");
   form.set(
     "line_items[0][price_data][product_data][description]",
-    "$5 reserves your place and gets you $50 off when the Aiwan shield launches. Fully refundable before launch.",
+    "$10 reserves your place and gets you $50 off when the Aiwan shield launches. Fully refundable before launch.",
   );
   form.set("payment_intent_data[description]", "Aiwan pre-sale reservation");
   form.set("payment_intent_data[statement_descriptor]", "AIWAN PRESALE");

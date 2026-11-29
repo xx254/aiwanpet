@@ -11,7 +11,7 @@ export default function ReserveThanks() {
     <section className="max-w-xl mx-auto px-5 py-24 text-center">
       <h1 className="text-4xl font-semibold tracking-tight mb-4">You&apos;re on the list.</h1>
       <p className="text-muted leading-relaxed mb-3">
-        Thank you. Your $5 reservation is in, and it comes off as $50 when the Aiwan
+        Thank you. Your $10 reservation is in, and it comes off as $50 when the Aiwan
         shield launches. Stripe will email your receipt.
       </p>
       <p className="text-muted leading-relaxed mb-8">

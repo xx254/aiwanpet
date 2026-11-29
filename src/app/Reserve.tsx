@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-// "Reserve for $5" button. Starts a Stripe Checkout Session and sends the visitor there.
+// "Reserve for $10" button. Starts a Stripe Checkout Session and sends the visitor there.
 export default function Reserve() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -37,7 +37,7 @@ export default function Reserve() {
         disabled={busy}
         className="w-full bg-brand text-white text-[15px] font-medium px-6 py-3.5 rounded-full hover:bg-brand-dark transition-colors disabled:opacity-60"
       >
-        {busy ? "Opening checkout…" : "Reserve yours for $5"}
+        {busy ? "Opening checkout…" : "Reserve yours for $10"}
       </button>
       {error && (
         <p className="mt-2 text-sm text-brand-dark" role="alert">
