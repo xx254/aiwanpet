@@ -19,7 +19,7 @@ It feels natural to pour kibble into a tidy tub. The sources we checked mostly a
 
 [Hill's Pet Nutrition](https://www.hillspet.com/content/cp-sites-aem/hills/hills-pet/en_us/home/pet-care/nutrition-feeding/cat-and-dog-food-storage-tips.html) gives a reason: the original bag "provides a fat barrier." Hill's also advises against plastic containers, which it says can add odor and taste, and says clean metal containers are acceptable. If you do use a container, keep the food in its bag inside it.
 
-The bag also carries the date code, which Hill's says to check, and the product name. If you ever need to check a recall, you will want both, and you will not have them if the kibble is in an unlabeled tub.
+The bag also carries the date code, which Hill's says to check, and the product name. If you ever [need to check a recall](/blog/cat-food-recall-multi-cat-home), you will want both, and you will not have them if the kibble is in an unlabeled tub.
 
 ### Where to keep it
 

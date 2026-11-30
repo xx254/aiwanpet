@@ -47,7 +47,7 @@ The FDA says to "wash and dry pet food bowls after each use" and to "wash water 
 
 A fresh bowl does not help if the food in the bag is already tired.
 
-- **Keep it in the original bag.** The FDA says to "store pet food and treats in the original container or bag," which keeps the lot number and use-by date to hand if there is a recall.
+- **Keep it in the original bag.** The FDA says to "store pet food and treats in the original container or bag," which keeps the lot number and use-by date to hand [if there is a recall](/blog/cat-food-recall-multi-cat-home).
 - **Put the bag inside a bin, not the kibble.** If you want a container, the FDA advises you "put the entire bag into the container rather than pour the kibble directly into it."
 - **Keep it cool and dry.** The FDA's page says "the temperature should be less than 80 F." PetMD says to avoid humid spots like the garage.
 - **Clean the bin between bags.** The FDA says to "wash and dry the storage container between finishing up one bag of kibble and filling it with another."

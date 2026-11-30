@@ -127,7 +127,7 @@ You can serve different foods, but you cannot assume the risk stays with one cat
 
 ### What if my cat ate another cat's raw food?
 
-Remove the rest, clean the area and wash your hands. Note which cat ate it, when, and the product name and lot details if you have them. Call your vet for advice, and do so immediately if any cat shows signs of illness. Check whether the product has been recalled.
+Remove the rest, clean the area and wash your hands. Note which cat ate it, when, and the product name and lot details if you have them. Call your vet for advice, and do so immediately if any cat shows signs of illness. [Check whether the product has been recalled](/blog/cat-food-recall-multi-cat-home).
 
 ### Is freeze-dried raw cat food safer?
 
