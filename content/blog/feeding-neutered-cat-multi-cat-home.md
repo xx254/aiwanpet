@@ -130,7 +130,7 @@ Possibly, if your vet agrees it suits each cat. Cats can share a food and still 
 
 ### Can I leave dry food out for a neutered cat?
 
-The review supports avoiding free-choice feeding in neutered cats. If another cat needs to graze, keep that food where your neutered cat cannot get it, or offer it in supervised portions.
+The review supports avoiding free-choice feeding in neutered cats. If [another cat needs to graze](/blog/grazing-cat-multi-cat-home), keep that food where your neutered cat cannot get it, or offer it in supervised portions.
 
 ---
 

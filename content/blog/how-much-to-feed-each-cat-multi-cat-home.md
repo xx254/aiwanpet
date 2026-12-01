@@ -115,7 +115,7 @@ Our comparison of [cat portion control methods](/blog/cat-portion-control-multip
 - **Separate rooms with closed doors.** Free and reliable, if you are home to reopen the doors and every cat eats in one sitting.
 - **Supervised meals, bowls lifted after a set time.** Good for prompt eaters. It struggles with grazers who leave half and come back later.
 - **Height or gap tricks.** A high shelf or a cat-sized gap can help when the size difference is large. Agile cats often get past.
-- **Selective feeders.** A feeder that recognises a collar tag or microchip lets a grazer return to its own bowl. It costs more, and some cats need time to accept it.
+- **Selective feeders.** A feeder that recognises a collar tag or microchip [lets a grazer return to its own bowl](/blog/grazing-cat-multi-cat-home). It costs more, and some cats need time to accept it.
 
 ---
 

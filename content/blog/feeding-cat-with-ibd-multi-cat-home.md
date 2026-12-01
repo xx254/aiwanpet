@@ -65,7 +65,7 @@ Here are three options. You can combine the first two.
 
 ### 1. Closed-door, timed meals
 
-Feed the IBD cat in one room and the others elsewhere. When the meal window ends, pick up every bowl before you open the door. It needs no new equipment, but someone has to be home for each meal, and grazers need another plan. No spare room? See [whether you really need a separate room](/blog/separate-room-feed-cats-differently).
+Feed the IBD cat in one room and the others elsewhere. When the meal window ends, pick up every bowl before you open the door. It needs no new equipment, but someone has to be home for each meal, and [grazers need another plan](/blog/grazing-cat-multi-cat-home). No spare room? See [whether you really need a separate room](/blog/separate-room-feed-cats-differently).
 
 International Cat Care suggests dividing a cat's daily ration into at least five portions across 24 hours. That is hard to supervise by hand. Ask your vet how many meals suit your cat, then build a schedule you can keep. If you serve wet food, check [how long it can sit out](/blog/how-long-can-wet-cat-food-sit-out-multi-cat-home).
 
