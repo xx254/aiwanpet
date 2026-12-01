@@ -13,6 +13,7 @@
     "@vercel/blob": "^2.8.2",
     "gray-matter": "^4.0.3",
     "next": "16.2.6",
+    "posthog-js": "^1.456.2",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "remark": "^15.0.1",

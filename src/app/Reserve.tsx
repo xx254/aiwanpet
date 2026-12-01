@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import posthog from "posthog-js";
 
 // "Reserve for $10" button. Starts a Stripe Checkout Session and sends the visitor there.
 // variant "hero" is the compact button used on top of the hero photo.
@@ -12,6 +13,7 @@ export default function Reserve({ variant = "section" }: { variant?: "section" |
   async function onClick() {
     setBusy(true);
     setError("");
+    posthog.capture("reserve_clicked", { variant });
     try {
       const res = await fetch("/api/reserve", {
         method: "POST",
@@ -24,6 +26,7 @@ export default function Reserve({ variant = "section" }: { variant?: "section" |
         setBusy(false);
         return;
       }
+      posthog.capture("reserve_checkout_started", { variant }, { transport: "sendBeacon" });
       window.location.href = data.url;
     } catch {
       setError("Something went wrong. Please try again.");

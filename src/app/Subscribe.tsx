@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import posthog from "posthog-js";
 
 type Status = "idle" | "sending" | "done" | "error";
 
@@ -34,6 +35,8 @@ export default function Subscribe({
         return;
       }
       setStatus("done");
+      // No email address here: analytics only needs which form was used.
+      posthog.capture("email_subscribed", { source, already: Boolean(data.already) });
       setMessage(data.already ? "You're already on the list. Thank you!" : "You're on the list. We'll be in touch.");
     } catch {
       setStatus("error");
