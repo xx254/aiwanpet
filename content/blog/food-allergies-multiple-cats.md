@@ -82,7 +82,7 @@ Your vet will recommend a specific food for the elimination trial. The two main 
 
 **Hydrolysed protein diets** — prescription diets where the proteins are broken into fragments too small to trigger an immune response. These work regardless of the cat's history with the protein source.
 
-Avoid raw food during the elimination trial. Raw food is not sterile and can carry pathogens. More practically, raw diet ingredients are often undisclosed or contain multiple protein sources, making it impossible to control the trial accurately.
+Avoid raw food during the elimination trial. [Raw food is not sterile](/blog/raw-cat-food-multi-cat-home) and can carry pathogens. More practically, raw diet ingredients are often undisclosed or contain multiple protein sources, making it impossible to control the trial accurately.
 
 ---
 
