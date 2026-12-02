@@ -58,7 +58,7 @@ The [Aiwan Cat Food Shield](https://aiwanpet.com) covers the bowl your thin cat 
 
 Underweight cats are frequently seniors or the more timid cat in the household, and overweight cats are frequently the confident one. Height exploits that difference.
 
-Put the thin cat's food somewhere the overweight cat finds inconvenient to reach — a stable shelf, the top of a cat tree, a counter they are permitted on. For an arthritic senior this needs steps or a ramp rather than a jump, and it needs checking that they can actually get up there comfortably every time.
+Put the thin cat's food somewhere the overweight cat finds inconvenient to reach — a stable shelf, the top of a cat tree, a counter they are permitted on. For an [arthritic senior this needs steps or a ramp](/blog/feeding-cat-with-arthritis-multi-cat-home) rather than a jump, and it needs checking that they can actually get up there comfortably every time.
 
 This is free and it works in many homes. It is not reliable — a motivated overweight cat will make the climb — but it reduces casual theft.
 

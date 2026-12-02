@@ -21,7 +21,7 @@ This has direct consequences for feeder choice:
 
 **Bowl depth and reach.** A deep bowl inside a housing requires the cat to lower their head and extend their neck into an enclosed space. For a cat with cervical or spinal arthritis, that position is uncomfortable, and they will shorten meals rather than complain about it.
 
-**Height off the ground.** A slightly raised bowl is usually kinder to an arthritic neck than one flat on the floor. But raised means a few centimetres, not a shelf they have to jump to.
+**Height off the ground.** A slightly raised bowl is usually [kinder to an arthritic neck](/blog/feeding-cat-with-arthritis-multi-cat-home) than one flat on the floor. But raised means a few centimetres, not a shelf they have to jump to.
 
 **Entry geometry.** Any design that requires the cat to push their head through a narrow opening is asking for a movement they may find difficult.
 

@@ -53,7 +53,7 @@ The classic fix, and often the right one. Feed the cats on a counter, a sturdy s
 
 **Works well when:** the cats are young, agile and confident jumpers, and the dog is not tall enough to reach.
 
-**Fails when:** the dog is a large breed or a determined counter-surfer, or one of the cats is old, arthritic, or overweight. Every meal becomes a jump, twice a day, for years. If you have a senior cat, read [Selective Feeding for Senior Cats](/blog/selective-feeding-senior-cats) before putting their food anywhere high.
+**Fails when:** the dog is a large breed or a determined counter-surfer, or one of the cats is [old, arthritic, or overweight](/blog/feeding-cat-with-arthritis-multi-cat-home). Every meal becomes a jump, twice a day, for years. If you have a senior cat, read [Selective Feeding for Senior Cats](/blog/selective-feeding-senior-cats) before putting their food anywhere high.
 
 ### 2. A cat-only room
 
