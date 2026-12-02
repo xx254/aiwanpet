@@ -267,7 +267,7 @@ export default function Home() {
                 Designed to disappear into the kitchen
               </h2>
               <p className="text-muted text-[15px] leading-relaxed mb-8 max-w-md">
-                A white frame, a charcoal top, a low profile, and no screen to
+                A white frame, a black top, a low profile, and no screen to
                 glow at you at 3am. It reads as furniture, not as a gadget
                 parked on the floor.
               </p>
