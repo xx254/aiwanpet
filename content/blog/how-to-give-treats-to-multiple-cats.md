@@ -94,7 +94,7 @@ If you are managing a prescription diet, see [how to feed prescription cat food 
 
 ## Skip the Dairy and the Table Scraps
 
-Cat owners often reach for milk, cheese or a bit of leftover meat. WSAVA lists "milk and dairy products" among foods to avoid, noting that "many cats are lactose intolerant." It also says human food and table scraps "can be unhealthy and potentially dangerous to cats," and lists onions, garlic, grapes, raisins, chocolate and xylitol among toxic ingredients. In a multi-cat home, these risks multiply: dropped food on the kitchen floor is available to every cat, not just the one you meant to share with.
+Cat owners often reach for milk, cheese or a bit of leftover meat. WSAVA lists "milk and dairy products" among foods to avoid, noting that "many cats are lactose intolerant." It also says [human food and table scraps](/blog/can-cats-eat-table-scraps-multi-cat-home) "can be unhealthy and potentially dangerous to cats," and lists onions, garlic, grapes, raisins, chocolate and xylitol among toxic ingredients. In a multi-cat home, these risks multiply: dropped food on the kitchen floor is available to every cat, not just the one you meant to share with.
 
 Treats that are made for cats, in a measured amount, are the safer option.
 

@@ -33,7 +33,7 @@ These pages do not give one number, and they are not all describing the same thi
 
 ### "Only this food" really means only
 
-Cornell says that during any food trial, all other food sources must be eliminated, including table scraps, flavored medications and treats. VCA also flags supplements, pet toothpaste and other medications given by mouth, and warns that eating something off the plan can compromise the trial, which may need to start over.
+Cornell says that during any food trial, all other food sources must be eliminated, [including table scraps](/blog/can-cats-eat-table-scraps-multi-cat-home), flavored medications and treats. VCA also flags supplements, pet toothpaste and other medications given by mouth, and warns that eating something off the plan can compromise the trial, which may need to start over.
 
 Do not stop a prescribed medicine on your own. Ask your vet whether there is a suitable unflavored form or another way to give it. If other cats take medicine too, see [how to medicate a cat without the wrong cat getting the dose](/blog/medicating-cat-multi-cat-home).
 

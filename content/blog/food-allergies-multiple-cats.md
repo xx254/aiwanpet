@@ -96,7 +96,7 @@ Eight to twelve weeks is a long time to manage strict separation in a multi-cat 
 
 **Expect some regression.** A cat that accidentally accesses the wrong food — a brief exposure while you were away, a meal that was not secured — requires restarting the clock. This is frustrating but necessary for a valid result.
 
-**Don't introduce anything new.** No new treats, no table scraps, no sharing from another cat's bowl. The trial only works if the variable is controlled.
+**Don't introduce anything new.** No new treats, [no table scraps](/blog/can-cats-eat-table-scraps-multi-cat-home), no sharing from another cat's bowl. The trial only works if the variable is controlled.
 
 ---
 
