@@ -66,7 +66,7 @@ The per-can or per-cup figure is the handy one. As a made-up example, if one dry
 
 AAFCO says feeding directions are [guidelines that may need adjusting](https://www.aafco.org/consumers/understanding-pet-food/reading-labels/) for an individual pet. A table cannot know that one of your cats naps all day while another never stops moving.
 
-It also cannot divide a shared bowl. For individual targets, read [how much to feed each cat](/blog/how-much-to-feed-each-cat-multi-cat-home), then consider [weighing portions on a scale](/blog/weigh-cat-food-scale-vs-scoop-multi-cat-home). If a cat eats both wet and dry food, count the calories from both.
+It also cannot divide a shared bowl. For individual targets, read [how much to feed each cat](/blog/how-much-to-feed-each-cat-multi-cat-home), then consider [weighing portions on a scale](/blog/weigh-cat-food-scale-vs-scoop-multi-cat-home). If a cat eats both wet and dry food, [count the calories from both](/blog/cat-food-calories-multi-cat-home).
 
 ---
 

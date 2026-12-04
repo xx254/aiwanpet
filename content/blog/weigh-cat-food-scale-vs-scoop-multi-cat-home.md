@@ -39,7 +39,7 @@ A scale only measures what you tell it to. The amount itself should start with y
 
 ### Step 2: Convert the target to grams
 
-Food labels often list calories per kilogram or per cup. The Tufts article gives a worked example: a food with 3,570 kcal/kg is 3.57 calories per gram, and you divide the daily calorie target by that figure. Their example is a 12 lb cat at ideal weight needing 250 calories a day, which comes to about 70 grams daily, or 35 grams per meal if fed twice. That is an illustration, not a rule for your cat, so use your own label.
+Food labels often list [calories per kilogram or per cup](/blog/cat-food-calories-multi-cat-home). The Tufts article gives a worked example: a food with 3,570 kcal/kg is 3.57 calories per gram, and you divide the daily calorie target by that figure. Their example is a 12 lb cat at ideal weight needing 250 calories a day, which comes to about 70 grams daily, or 35 grams per meal if fed twice. That is an illustration, not a rule for your cat, so use your own label.
 
 If your bag only gives cups, the Guelph post suggests finding the weight of one cup on the bag or the manufacturer's website.
 
