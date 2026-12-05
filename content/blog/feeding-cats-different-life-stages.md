@@ -42,7 +42,7 @@ This is one of the easier combinations to manage.
 
 **Option 2: All cats eat kitten food, temporarily.** If the adult cat is at a healthy weight and you have a kitten for less than a year, some vets will recommend simply feeding everyone kitten food until the kitten reaches adulthood. The adult cat will eat slightly more calories than ideal, but the extra weight gain over this period is usually minimal and manageable with slightly reduced portions.
 
-**Option 3: Elevated feeding station for the adult.** Feed the adult cat on a surface the kitten cannot reach. This works if the kitten is young and small enough that height is a real barrier.
+**Option 3: Elevated feeding station for the adult.** Feed the adult cat on a surface the kitten cannot reach. This works if the kitten is young and small enough that [height is a real barrier](/blog/raised-cat-feeding-station-multi-cat-home).
 
 **Option 4: Microchip feeder for one or both.** The adult's bowl only opens for the adult. The kitten's food can be left out more freely (kittens should have more regular access to food). This is particularly useful if the adult cat tends to eat the kitten's food.
 

@@ -54,7 +54,7 @@ Before getting to solutions, it is worth addressing the approaches most people t
 
 **Feeding at the same time in different corners:** A determined food stealer will simply finish its own meal quickly and cross the room. The distance buys seconds, not security.
 
-**Placing one bowl on a high surface:** This works only if the food-stealing cat genuinely cannot access that height — which is rare, since cats are excellent climbers.
+**Placing one bowl on a high surface:** This works only if the food-stealing cat [genuinely cannot access that height](/blog/raised-cat-feeding-station-multi-cat-home) — which is rare, since cats are excellent climbers.
 
 ---
 
