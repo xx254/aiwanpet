@@ -99,7 +99,7 @@ Finish before you refill anything. Our guide to [cleaning cat food bowls in a mu
 
 Normally you'd change food slowly. [PetMD's guide to switching cat food](https://www.petmd.com/cat/nutrition/how-to-switch-cat-food) suggests seven to ten days and warns that an abrupt change will likely cause digestive upset. After a recall, you may not be able to blend the old food into the new one.
 
-Ask your vet which replacement makes sense. If the recalled food was a prescription diet, call before choosing a substitute, and keep the replacement for [the cat it is meant for](/blog/prescription-cat-food-multiple-cats). Tell your vet when each food was served, since an upset stomach after a quick switch can be hard to interpret. If you later change long-term foods, see [switching food with multiple cats](/blog/switch-cat-food-multiple-cats).
+Ask your vet which replacement makes sense. If the recalled food was a prescription diet, call before choosing a substitute, and keep the replacement for [the cat it is meant for](/blog/prescription-cat-food-multiple-cats). Tell your vet when each food was served, since an [upset stomach after a quick switch](/blog/feeding-cat-with-sensitive-stomach-multi-cat-home) can be hard to interpret. If you later change long-term foods, see [switching food with multiple cats](/blog/switch-cat-food-multiple-cats).
 
 ### Make sure everyone is actually eating
 

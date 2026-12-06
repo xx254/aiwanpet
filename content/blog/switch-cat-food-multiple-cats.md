@@ -126,7 +126,7 @@ Separate stations and careful mixing take time at every meal, usually two or thr
 
 ### How long does it take to switch cat food?
 
-Usually seven to ten days, moving from 25% new food to 100% in steps. Cats with sensitive stomachs, older cats, or cats changing from dry to wet (or the reverse) may need longer. Follow your vet's timeline for prescription diets.
+Usually seven to ten days, moving from 25% new food to 100% in steps. [Cats with sensitive stomachs](/blog/feeding-cat-with-sensitive-stomach-multi-cat-home), older cats, or cats changing from dry to wet (or the reverse) may need longer. Follow your vet's timeline for prescription diets.
 
 ### Can I switch all my cats to a new food at the same time?
 

@@ -46,7 +46,7 @@ This is especially common when cats are fed different foods. The hovering cat ca
 
 If a cat is eating food it should not be eating — particularly prescription food formulated for a different condition — digestive symptoms often follow.
 
-Vomiting, loose stools, or changes in litter box habits after meals can indicate that a cat ate something that does not agree with it. If your vet has recently changed one cat's diet and you notice the other cat having stomach issues, this is worth investigating.
+Vomiting, loose stools, or changes in litter box habits after meals can indicate that a cat ate something that does not agree with it. If your vet has recently changed one cat's diet and you notice the other cat [having stomach issues](/blog/feeding-cat-with-sensitive-stomach-multi-cat-home), this is worth investigating.
 
 **What to do:** Watch which cat uses the litter box after mealtimes and note the consistency. If one cat consistently has digestive upset and you cannot trace it to its own food, consider whether it is eating something it should not be.
 
