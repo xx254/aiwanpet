@@ -33,7 +33,7 @@ Zoning converts an impossible problem into three manageable ones. The cats in Zo
 
 ## Work Out Your Actual Constraint
 
-With a dozen cats, the binding constraint is rarely food cost. It is one of these:
+With a dozen cats, the binding constraint is rarely [food cost](/blog/cat-food-cost-multiple-cats). It is one of these:
 
 **Time.** Twelve cats, three zones, twice a day, plus medication rounds, plus cleaning. Anything that requires you to be physically present at a specific moment is expensive, and anything that runs unattended is worth disproportionately more than it costs.
 

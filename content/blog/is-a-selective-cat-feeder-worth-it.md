@@ -109,7 +109,7 @@ Standalone microchip feeders generally sit in the low hundreds of dollars per un
 You need protection on each bowl whose contents matter. Often that is one cat's food, not everyone's. A common working setup is one protected bowl for the cat on the prescription diet and a normal bowl for the rest.
 
 **Will it pay for itself if my cat is only on a weight-loss diet?**
-Usually yes, but the saving is mostly not in food cost — it is in the diet actually working. Weight-loss plans fail far more often from uncounted calories than from the plan being wrong.
+Usually yes, but the saving is mostly not in [food cost](/blog/cat-food-cost-multiple-cats) — it is in the diet actually working. Weight-loss plans fail far more often from uncounted calories than from the plan being wrong.
 
 **Can I try room separation first and buy a feeder later?**
 That is a sensible order, and many people arrive at a feeder exactly that way. Give separation an honest month. If you are still doing it correctly at every meal after four weeks, it may be a workable long-term system for you.
