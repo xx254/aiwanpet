@@ -15,7 +15,7 @@ This guide covers why a cat not eating is more urgent than it looks, how to find
 
 ## Why a Cat Not Eating Can't Wait
 
-For us a skipped meal is a small thing. For cats it is more serious, because of a liver condition called hepatic lipidosis, or fatty liver disease.
+For us a skipped meal is a small thing. For cats it is more serious, because of a liver condition called hepatic lipidosis, or [fatty liver disease](/blog/feeding-cat-with-fatty-liver-disease-multi-cat-home).
 
 Cornell's Feline Health Center describes [hepatic lipidosis](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hepatic-lipidosis) as a "frequently diagnosed" condition that "can severely impair the health and proper functioning of a cat's liver and, if not promptly reversed, can be fatal." Cornell notes the incidence "seems much higher in obese cats."
 

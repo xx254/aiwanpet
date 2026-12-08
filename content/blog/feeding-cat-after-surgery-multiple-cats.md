@@ -125,7 +125,7 @@ Follow your vet's discharge instructions, because timing depends on the procedur
 
 ### Is it normal for my cat not to eat after surgery?
 
-A small appetite on the first day is common. Call your vet if it doesn't improve. VCA says fatty liver disease usually follows three to four days of little or no eating, and is more likely in cats who were overweight beforehand.
+A small appetite on the first day is common. Call your vet if it doesn't improve. VCA says [fatty liver disease](/blog/feeding-cat-with-fatty-liver-disease-multi-cat-home) usually follows three to four days of little or no eating, and is more likely in cats who were overweight beforehand.
 
 ### Can a cat eat with a cone on?
 

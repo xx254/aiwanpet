@@ -122,7 +122,7 @@ It can, for the fast eater, because it stretches out his meal so the gap closes.
 
 ### When should I worry that a slow eater is not eating enough?
 
-If she is losing weight, leaving most of her meals, or has gone a few days with little or no eating, call your vet. VCA describes liver disease that can follow three to four consecutive days of little or no eating.
+If she is losing weight, leaving most of her meals, or has gone a few days with little or no eating, call your vet. VCA describes [liver disease](/blog/feeding-cat-with-fatty-liver-disease-multi-cat-home) that can follow three to four consecutive days of little or no eating.
 
 ---
 
