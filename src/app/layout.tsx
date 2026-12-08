@@ -42,7 +42,8 @@ export default function RootLayout({
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/icon.svg" alt="" width={28} height={28} className="w-7 h-7" />
-              Aiwan
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/aiwan-wordmark.png" alt="Aiwan" width={600} height={131} className="h-[18px] w-auto" />
             </Link>
             <nav className="hidden md:flex items-center gap-8 text-sm text-ink">
               {nav.map((item) => (
@@ -69,9 +70,8 @@ export default function RootLayout({
         <footer className="bg-ink text-white/70 mt-24 rounded-t-[36px]">
           <div className="max-w-6xl mx-auto px-5 py-12 grid gap-8 sm:grid-cols-3">
             <div>
-              <div className="text-white text-lg font-bold tracking-[0.12em] uppercase mb-3">
-                Aiwan
-              </div>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/brand/aiwan-wordmark-white.png" alt="Aiwan" width={600} height={131} className="h-5 w-auto mb-3" />
               <p className="text-sm leading-relaxed max-w-xs">
                 An RFID food shield for homes where one cat eats the wrong bowl.
               </p>
