@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import AnchorLink from "./AnchorLink";
 import { getAllPosts } from "@/lib/posts";
 import ScrollVideo from "./ScrollVideo";
 import Reveal from "./Reveal";
@@ -111,12 +112,12 @@ export default function Home() {
                   </p>
                   <div className="flex flex-wrap items-start gap-3">
                     <Reserve variant="hero" />
-                    <Link
+                    <AnchorLink
                       href="/#how"
                       className="bg-white/10 backdrop-blur-sm border border-white/40 text-white font-medium px-7 py-3.5 rounded-full hover:bg-white hover:text-ink transition-colors"
                     >
                       How it works
-                    </Link>
+                    </AnchorLink>
                   </div>
                   <p className="mt-3 text-[13px] text-white/80">
                     Fully refundable any time before launch. Secure payment by Stripe.
@@ -124,18 +125,18 @@ export default function Home() {
                 </>
               ) : (
                 <div className="flex flex-wrap gap-3">
-                  <Link
+                  <AnchorLink
                     href="/#product"
                     className="bg-brand text-white font-medium px-7 py-3 rounded-full shadow-soft hover:bg-brand-dark transition-colors"
                   >
                     See the shield
-                  </Link>
-                  <Link
+                  </AnchorLink>
+                  <AnchorLink
                     href="/#how"
                     className="bg-white/10 backdrop-blur-sm border border-white/40 text-white font-medium px-7 py-3 rounded-full hover:bg-white hover:text-ink transition-colors"
                   >
                     How it works
-                  </Link>
+                  </AnchorLink>
                 </div>
               )}
             </Reveal>

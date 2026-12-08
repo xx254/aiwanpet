@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Link from "next/link";
+import AnchorLink from "./AnchorLink";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -47,21 +48,21 @@ export default function RootLayout({
             </Link>
             <nav className="hidden md:flex items-center gap-8 text-sm text-ink">
               {nav.map((item) => (
-                <Link
+                <AnchorLink
                   key={item.href}
                   href={item.href}
                   className="hover:text-brand-dark transition-colors"
                 >
                   {item.label}
-                </Link>
+                </AnchorLink>
               ))}
             </nav>
-            <Link
+            <AnchorLink
               href={process.env.STRIPE_SECRET_KEY ? "/#reserve" : "/#product"}
               className="bg-brand text-white text-sm font-medium px-5 py-2.5 rounded-full shadow-soft hover:bg-brand-dark transition-colors"
             >
               {process.env.STRIPE_SECRET_KEY ? "Reserve for $10" : "Get Aiwan"}
-            </Link>
+            </AnchorLink>
           </div>
         </header>
 
@@ -81,9 +82,9 @@ export default function RootLayout({
               <ul className="space-y-2">
                 {nav.map((item) => (
                   <li key={item.href}>
-                    <Link href={item.href} className="hover:text-white transition-colors">
+                    <AnchorLink href={item.href} className="hover:text-white transition-colors">
                       {item.label}
-                    </Link>
+                    </AnchorLink>
                   </li>
                 ))}
               </ul>
