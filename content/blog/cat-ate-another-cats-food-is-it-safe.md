@@ -21,7 +21,7 @@ If it was only food, estimate the amount. A few licks is different from a whole 
 
 ### Separate the cats and note the details
 
-Take the food away and put the cats in different rooms for the next meal. Write down which cat ate, which food, and roughly when. If you do need to call your vet, those are the first three things they will ask.
+Take the food away and put the cats in different rooms for the next meal. Write down [which cat ate, which food](/blog/cat-diarrhea-food-multi-cat-home), and roughly when. If you do need to call your vet, those are the first three things they will ask.
 
 ---
 

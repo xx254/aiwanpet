@@ -101,7 +101,7 @@ One more multi-cat point: tell your vet about every cat's diet and anything that
 
 ### Recurring or regular upsets
 
-If the episodes keep coming back, ask the vet about testing before you spend months trying new brands. VCA lists conditions such as food allergies and inflammatory bowel disease among the possible causes of ongoing diarrhea. If your vet confirms IBD or a food allergy, these posts go deeper: [feeding a cat with IBD](/blog/feeding-cat-with-ibd-multi-cat-home) and [managing food allergies in multiple cats](/blog/food-allergies-multiple-cats).
+If the episodes keep coming back, ask the vet about testing before you spend months trying new brands. VCA lists conditions such as food allergies and inflammatory bowel disease among the [possible causes of ongoing diarrhea](/blog/cat-diarrhea-food-multi-cat-home). If your vet confirms IBD or a food allergy, these posts go deeper: [feeding a cat with IBD](/blog/feeding-cat-with-ibd-multi-cat-home) and [managing food allergies in multiple cats](/blog/food-allergies-multiple-cats).
 
 ---
 
