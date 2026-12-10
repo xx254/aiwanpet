@@ -84,7 +84,7 @@ The **Aiwan Cat Food Shield** is designed for exactly this situation. It fits ov
 
 **Multiple small meals may help.** If your cat is nauseous (common in CKD), smaller and more frequent meals are better tolerated than two large ones.
 
-**Do not force-feed if the cat refuses.** If a CKD cat consistently refuses its prescription food, contact your vet. There may be palatability options, appetite stimulants, or alternative formulations available. Forcing food or significantly stressing a cat with CKD is counterproductive.
+**Do not force-feed if the cat refuses.** If a CKD cat consistently refuses its prescription food, contact your vet. There may be palatability options, [appetite stimulants](/blog/appetite-stimulant-cat-multi-cat-home), or alternative formulations available. Forcing food or significantly stressing a cat with CKD is counterproductive.
 
 ---
 

@@ -77,7 +77,7 @@ Worth saying plainly.
 
 **A cat in the last stage of a terminal illness** should eat whatever they will eat, wherever they will eat it. Dietary optimisation stops being the priority. If a hospice cat wants the other cat's food, let them have it.
 
-**A cat who is barely eating** needs the barriers to eating removed, not added. Protect the food from the other cats by supervision or separation while you work on appetite; do not put a mechanism between a struggling cat and their dinner.
+**A cat who is barely eating** needs the barriers to eating removed, not added. Protect the food from the other cats by supervision or separation [while you work on appetite](/blog/appetite-stimulant-cat-multi-cat-home); do not put a mechanism between a struggling cat and their dinner.
 
 ---
 

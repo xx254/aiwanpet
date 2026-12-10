@@ -35,7 +35,7 @@ Your own vet's instructions come first. The published guidance gives a fair pict
 
 VCA explains that "a feeding tube is surgically implanted into your cat, so you can syringe-feed a special diet directly into your cat's gastrointestinal tract," and that it "may be placed into the esophagus or the stomach." Merck says "E-tube feeding is the preferred method of provisioning nutritional support." VCA's guide to [tube feeding in cats](https://vcahospitals.com/four-seasons/know-your-pet/tube-feeding-in-cats) notes that "most cats have a padded bandage or other wrap placed around their neck where the tube is inserted."
 
-Merck is clear that a pill won't replace the tube: "Appetite stimulants will not recover cats with severe HL."
+Merck is clear that a pill won't replace the tube: "[Appetite stimulants](/blog/appetite-stimulant-cat-multi-cat-home) will not recover cats with severe HL."
 
 ### How often, and for how long
 
