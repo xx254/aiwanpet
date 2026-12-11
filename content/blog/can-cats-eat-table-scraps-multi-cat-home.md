@@ -122,7 +122,7 @@ It is not complicated. It just means deciding once, instead of arguing with a ca
 
 ## When This Won't Work
 
-Open-plan homes may have no door to close, and a determined jumper can reach a counter in the time it takes to answer the phone. Parties are harder still: plates get left on side tables and guests feel generous. Putting the cats in a quiet room with their own things may be the realistic choice for that evening.
+Open-plan homes may have no door to close, and a determined jumper can reach a counter in the time it takes to answer the phone. Parties are harder still: plates get left on side tables and [guests feel generous](/blog/feeding-multiple-cats-when-you-have-guests). Putting the cats in a quiet room with their own things may be the realistic choice for that evening.
 
 Separate feeding also cannot protect food that is out in the open on a plate. And if a cat is suddenly ravenous, or raiding food they used to ignore, do not treat it as bad manners alone. Book a vet visit.
 

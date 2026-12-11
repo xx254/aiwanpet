@@ -45,7 +45,7 @@ The most low-cost approach is to feed each cat separately under direct supervisi
 
 **Works well for:** Households where someone is reliably home at every mealtime and cats cooperate with being separated.
 
-**Breaks down when:** You have irregular schedules, guests who forget the rules, cats that cry at doors, or an automatic feeder in the mix.
+**Breaks down when:** You have irregular schedules, [guests who forget the rules](/blog/feeding-multiple-cats-when-you-have-guests), cats that cry at doors, or an automatic feeder in the mix.
 
 ---
 

@@ -108,7 +108,7 @@ If the cat is losing weight too quickly (more than 1–2% per week), increase th
 
 **[Giving the dieting cat extra treats](/blog/how-to-give-treats-to-multiple-cats) to compensate.** Treats are calories. If you are tracking intake, treats need to count.
 
-**Letting the diet slide at weekends or when guests visit.** Consistency over weeks and months is what produces results. Intermittent lapses add up.
+**Letting the diet slide at weekends or [when guests visit](/blog/feeding-multiple-cats-when-you-have-guests).** Consistency over weeks and months is what produces results. Intermittent lapses add up.
 
 **Assuming the problem is the food, not the quantity.** Many cats become overweight eating standard-quality food — the issue is portion size and activity, not food brand.
 
