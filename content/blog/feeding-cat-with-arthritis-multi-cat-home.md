@@ -79,7 +79,7 @@ If your arthritic cat is overweight and another cat in the house is thin or stil
 
 Your vet may suggest a diet that supports joint health, possibly while helping with weight loss. VCA's nutrition page discusses omega-3 fatty acids, specifically EPA and DHA, as a way to help with chronic joint inflammation. Ask your vet whether a particular food provides a useful amount for your cat, and whether it suits any other condition they have.
 
-Be careful with add-ons. PDSA says joint supplements are not a replacement for medication and do not work for all cats, and that there is little scientific evidence of benefit in cats for them. VCA says not to give over-the-counter supplements without discussing them with your vet first.
+Be careful with add-ons. PDSA says [joint supplements](/blog/cat-supplements-multi-cat-home) are not a replacement for medication and do not work for all cats, and that there is little scientific evidence of benefit in cats for them. VCA says not to give over-the-counter supplements without discussing them with your vet first.
 
 If one cat is on a joint diet, do not assume the others should eat it too. Ask about each cat. See [how to feed an older cat alongside younger ones](/blog/senior-cat-diet-multiple-cats) if age is part of the difference.
 

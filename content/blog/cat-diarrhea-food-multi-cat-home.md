@@ -62,7 +62,7 @@ VCA says "it is important to always provide easy access to water, because a cat 
 
 ### Ask before you change the diet
 
-VCA says that for an otherwise healthy adult cat, the vet "may advise you to withhold food for a short time or to feed small amounts of a veterinary diet for gastrointestinal problems." That is the vet's call, not a default. If a cat is not eating at all, ring the clinic rather than waiting; our guide to [which cat skipped a meal](/blog/cat-not-eating-multi-cat-home) explains why. For probiotics or supplements, VCA's advice is to "consult your veterinarian before offering anything to your cat."
+VCA says that for an otherwise healthy adult cat, the vet "may advise you to withhold food for a short time or to feed small amounts of a veterinary diet for gastrointestinal problems." That is the vet's call, not a default. If a cat is not eating at all, ring the clinic rather than waiting; our guide to [which cat skipped a meal](/blog/cat-not-eating-multi-cat-home) explains why. For [probiotics or supplements](/blog/cat-supplements-multi-cat-home), VCA's advice is to "consult your veterinarian before offering anything to your cat."
 
 ### Bring a fresh sample
 
