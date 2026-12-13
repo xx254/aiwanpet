@@ -27,7 +27,7 @@ Look out for the phrase "intended for intermittent or supplemental feeding only.
 
 The [World Small Animal Veterinary Association (WSAVA) label guide](https://wsava.org/wp-content/uploads/2021/04/Selecting-a-pet-food-for-your-pet-updated-2021_WSAVA-Global-Nutrition-Toolkit.pdf) says foods labeled for intermittent, short-term or complementary feeding should be only a small part of the diet, 10% or less. The exception it gives is a therapeutic diet fed under veterinary supervision.
 
-In a busy home, think about who actually eats that tasty topper. If one cat reliably gets to it first, a small extra meant to be shared can end up going mostly to that cat. [How to give treats to multiple cats](/blog/how-to-give-treats-to-multiple-cats) can help you divide extras fairly.
+In a busy home, think about who actually eats that [tasty topper](/blog/cat-food-toppers-multi-cat-home). If one cat reliably gets to it first, a small extra meant to be shared can end up going mostly to that cat. [How to give treats to multiple cats](/blog/how-to-give-treats-to-multiple-cats) can help you divide extras fairly.
 
 ### How was the claim backed up?
 

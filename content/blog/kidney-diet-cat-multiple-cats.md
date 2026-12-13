@@ -109,7 +109,7 @@ Very important. CKD is progressive and dietary management is one of the most evi
 Homemade diets formulated by a board-certified veterinary nutritionist can work, but they require precise execution and supplementation. This is not something to do from an online recipe. If you are interested in this option, ask for a referral to a veterinary nutritionist.
 
 **My CKD cat won't eat its prescription food. What should I do?**
-Talk to your vet. Options include trying different brands of prescription kidney food (palatability varies significantly), adding low-sodium broth or a small amount of palatable food as a topper, appetite stimulants, or for some cats in early CKD, a gradual transition approach.
+Talk to your vet. Options include trying different brands of prescription kidney food (palatability varies significantly), adding low-sodium broth or a small amount of palatable food [as a topper](/blog/cat-food-toppers-multi-cat-home), appetite stimulants, or for some cats in early CKD, a gradual transition approach.
 
 **Will my healthy cats be harmed if they eat the CKD cat's prescription food occasionally?**
 Short-term, occasional exposure is unlikely to cause noticeable harm. However, kidney diets are not nutritionally complete for healthy adult cats at those protein levels over the long term. The goal is to prevent regular or consistent cross-eating.
