@@ -40,7 +40,7 @@ If you are not sure which cat is the pusher and which is the pushed, our guide o
 
 ## Step 1: Rule Out a Medical Reason
 
-Before you assume this is social, rule out the body. A cat that hangs back from the bowl may be in pain, have sore teeth, feel nauseous or simply feel unwell. Reduced appetite is not something to put down to personality. If the change is new, or she is losing weight, book a vet visit. A hands-on [body condition check](/blog/cat-body-condition-score-multi-cat-home) every couple of weeks gives you something concrete to tell the vet.
+Before you assume this is social, rule out the body. A cat that hangs back from the bowl may be in pain, have sore teeth, feel nauseous or simply feel unwell. Reduced appetite is not something to put down to personality. If the change is new, or she is losing weight, book a vet visit. A hands-on [body condition check](/blog/cat-body-condition-score-multi-cat-home) every couple of weeks gives you [something concrete to tell the vet](/blog/vet-visit-diet-history-multi-cat-home).
 
 ---
 

@@ -91,7 +91,7 @@ Picture a three-cat home. Poppy is a bold young cat who eats fast. Walnut is mid
 
 One week, the owner starts a log. She puts Tilly's meals in the bedroom with the door closed and writes down what is left. By Friday, a pattern has appeared: Tilly leaves some of each meal, every day. Under the old system, the hallway bowl would have been empty by evening, because Poppy and Walnut would have finished it. Nothing would have looked wrong.
 
-This is invented, but it shows the point. Tilly's change was visible only because she was fed separately and someone wrote it down. The owner now has something specific to tell the vet.
+This is invented, but it shows the point. Tilly's change was visible only because she was fed separately and someone wrote it down. The owner now has [something specific to tell the vet](/blog/vet-visit-diet-history-multi-cat-home).
 
 ---
 

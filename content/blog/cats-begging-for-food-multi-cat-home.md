@@ -31,7 +31,7 @@ That does not mean every begging cat is bored. It does mean a long gap between t
 
 ### Sometimes it is not behaviour at all
 
-A cat that suddenly begs much more than usual, or that eats well and still loses weight, may have a medical problem. Hunger that does not match the amount eaten is worth a vet visit before you try to train it away. [Why is my cat always hungry](/blog/why-is-my-cat-always-hungry) goes through what to look for and what to tell the vet.
+A cat that suddenly begs much more than usual, or that eats well and still loses weight, may have a medical problem. Hunger that does not match the amount eaten is worth a vet visit before you try to train it away. [Why is my cat always hungry](/blog/why-is-my-cat-always-hungry) goes through what to look for and [what to tell the vet](/blog/vet-visit-diet-history-multi-cat-home).
 
 ---
 
