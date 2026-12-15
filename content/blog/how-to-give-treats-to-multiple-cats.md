@@ -23,7 +23,7 @@ The AAFP feeding guidelines make the wider point that anxious cats, "in an attem
 
 ## Know What Counts as a Treat
 
-Most owners count the obvious ones: the crunchy bites, the squeezable tubes, the freeze-dried chicken. The World Small Animal Veterinary Association (WSAVA) defines treats more broadly. In its [guide to feeding treats to your cat](https://wsava.org/wp-content/uploads/2025/11/WSAVA_GuidetoTreats_Cats_251107.pdf), treats are "any food items that are given to your cat in addition to a complete and balanced diet," including "snacks, chews, supplements, and foods used to administer medication."
+Most owners count the obvious ones: the crunchy bites, the squeezable tubes, the [freeze-dried chicken](/blog/freeze-dried-cat-food-multi-cat-home). The World Small Animal Veterinary Association (WSAVA) defines treats more broadly. In its [guide to feeding treats to your cat](https://wsava.org/wp-content/uploads/2025/11/WSAVA_GuidetoTreats_Cats_251107.pdf), treats are "any food items that are given to your cat in addition to a complete and balanced diet," including "snacks, chews, supplements, and foods used to administer medication."
 
 That last part matters in a multi-cat home. The dab of paste you use to hide a tablet, the lick of tuna you offer so a cat will go in the carrier, and the "just a nibble" of your own dinner all count. Each one is small, and together they can add up.
 

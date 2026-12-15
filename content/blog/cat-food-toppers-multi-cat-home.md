@@ -15,7 +15,7 @@ This guide covers when a topper is a sensible tool, how to count it, how to keep
 
 ## What a Topper Is For (and What It Isn't)
 
-A topper is a small addition on top of a regular meal: a spoonful of wet food on kibble, a little warm water or broth, flakes, a crumbled freeze-dried treat. People use them for a few reasons:
+A topper is a small addition on top of a regular meal: a spoonful of wet food on kibble, a little warm water or broth, flakes, [a crumbled freeze-dried treat](/blog/freeze-dried-cat-food-multi-cat-home). People use them for a few reasons:
 
 - To tempt a picky cat or one who is off her food.
 - To make a prescription or new food more appealing.

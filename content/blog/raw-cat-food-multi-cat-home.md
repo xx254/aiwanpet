@@ -27,7 +27,7 @@ That study is older, but the concern has not gone away. In September 2025, Corne
 
 ### Frozen and freeze-dried are still raw
 
-This is easy to overlook with treats from a shelf. The CDC says freeze-drying, dehydrating or freezing raw animal protein only reduces the amount of germs. If a pouch of crunchy treats is freeze-dried raw meat, treat it as raw. In a house where everyone gets a few, our post on [giving treats to multiple cats](/blog/how-to-give-treats-to-multiple-cats) can help you keep track of who gets what.
+This is easy to overlook with treats from a shelf. The CDC says freeze-drying, dehydrating or freezing raw animal protein only reduces the amount of germs. If a pouch of crunchy treats is [freeze-dried raw meat](/blog/freeze-dried-cat-food-multi-cat-home), treat it as raw. In a house where everyone gets a few, our post on [giving treats to multiple cats](/blog/how-to-give-treats-to-multiple-cats) can help you keep track of who gets what.
 
 ---
 
