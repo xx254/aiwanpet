@@ -36,7 +36,7 @@ The UK veterinary charity PDSA lists the usual causes on its page [my cat isn't 
 - **Teeth and gums.** PDSA notes that "tooth and gum disease is painful and can put cats off eating." A cat with a sore mouth may walk up to the bowl, sniff, and walk off.
 - **Kidney disease**, which PDSA says "often causes vomiting, increased thirst and a reduced appetite."
 - **Pain and fever**, including pain you can't see.
-- **Other illness**: PDSA names heart disease, pancreatitis, liver disease and cancer.
+- **Other illness**: PDSA names [heart disease](/blog/feeding-cat-with-heart-disease-multi-cat-home), pancreatitis, liver disease and cancer.
 
 PDSA's advice is short: "Contact your vet for an appointment if your cat stops eating."
 

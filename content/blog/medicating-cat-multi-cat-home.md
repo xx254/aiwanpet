@@ -15,7 +15,7 @@ Most owners hide medication in food. It is the least stressful method for everyo
 
 For some medications, a missed dose or a doubled dose is a minor problem. For others it is an emergency. It is worth knowing which category you are in.
 
-**Medication in the wrong cat can be seriously harmful.** Cats metabolise many drugs differently from other species, and a drug that is safe for the cat it was prescribed to is not automatically safe for a housemate — different weight, different kidney and liver function, different concurrent conditions. This is particularly true of pain medication, heart medication, and anything dosed by body weight.
+**Medication in the wrong cat can be seriously harmful.** Cats metabolise many drugs differently from other species, and a drug that is safe for the cat it was prescribed to is not automatically safe for a housemate — different weight, different kidney and liver function, different concurrent conditions. This is particularly true of pain medication, [heart medication](/blog/feeding-cat-with-heart-disease-multi-cat-home), and anything dosed by body weight.
 
 **A missed dose matters most where timing is the whole point.** Insulin, thyroid medication, anti-seizure drugs, and antibiotics all depend on consistent levels. An antibiotic course with half the doses missed is not a shorter course; it is a failed one.
 

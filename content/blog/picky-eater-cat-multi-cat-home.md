@@ -15,7 +15,7 @@ A picky eater is hard enough in a one-cat home. With several cats, the bowl empt
 
 It is tempting to assume a fussy cat is just being difficult. Vets tend to say the opposite for a cat whose behaviour has changed.
 
-PetMD's article [Why Are Cats Such Picky Eaters?](https://www.petmd.com/cat/nutrition/why-are-cats-picky-eaters), reviewed by a veterinarian, says sudden pickiness most of the time has a medical cause, and lists kidney disease, gastrointestinal problems, dental disease, arthritis, respiratory infections and heart disease among the possibilities. It also says not to let a cat go more than 24 hours without eating, and that a cat who suddenly stops eating needs to be seen by a veterinarian.
+PetMD's article [Why Are Cats Such Picky Eaters?](https://www.petmd.com/cat/nutrition/why-are-cats-picky-eaters), reviewed by a veterinarian, says sudden pickiness most of the time has a medical cause, and lists kidney disease, gastrointestinal problems, dental disease, arthritis, respiratory infections and [heart disease](/blog/feeding-cat-with-heart-disease-multi-cat-home) among the possibilities. It also says not to let a cat go more than 24 hours without eating, and that a cat who suddenly stops eating needs to be seen by a veterinarian.
 
 The reason for the urgency is a liver condition. Cornell's page on [hepatic lipidosis](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hepatic-lipidosis) describes a cat's near-total avoidance of her food as almost always accompanied or preceded by the disease, and says it can be fatal if not promptly reversed. Cornell notes it can affect cats of any age and body condition, though it seems much more common in obese cats.
 
