@@ -18,7 +18,15 @@ export default function Reserve({ variant = "section" }: { variant?: "section" |
       const res = await fetch("/api/reserve", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({}),
+        body: JSON.stringify({
+          distinct_id: posthog.get_distinct_id?.() || "",
+          utm_source: new URLSearchParams(window.location.search).get("utm_source") || "",
+          utm_medium: new URLSearchParams(window.location.search).get("utm_medium") || "",
+          utm_campaign: new URLSearchParams(window.location.search).get("utm_campaign") || "",
+          referrer: document.referrer ? new URL(document.referrer).hostname : "",
+          landing_path: window.location.pathname,
+          variant,
+        }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || !data.ok || !data.url) {
