@@ -82,7 +82,7 @@ Do not move the whole group to the next step on the same day just because it's e
 
 ### 7. Keep everything else the same
 
-The food is the change. Keep mealtimes, bowls and feeding spots as they were. Ideally don't start a food switch in the same week as a move, a new cat, or a stay at the boarding cattery.
+The food is the change. Keep mealtimes, bowls and feeding spots as they were. Ideally don't start a food switch in the [same week as a move](/blog/feeding-multiple-cats-when-moving-house), a new cat, or a stay at the boarding cattery.
 
 ---
 

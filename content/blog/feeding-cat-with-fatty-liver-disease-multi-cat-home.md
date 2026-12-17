@@ -125,7 +125,7 @@ It is uncommon. Cornell says survivors rarely relapse, and Merck says recurrence
 
 ### Can a new cat in the house cause fatty liver disease?
 
-It can be part of the chain. Merck lists newly introduced pets, moving house, losing a pet or family member, boarding and forced diet changes among the things that can lead to food deprivation in overweight cats. Watch each cat's intake after any big household change; our guide to [feeding a new cat alongside resident cats](/blog/how-to-feed-a-new-cat-with-resident-cats) covers that period.
+It can be part of the chain. Merck lists newly introduced pets, [moving house](/blog/feeding-multiple-cats-when-moving-house), losing a pet or family member, boarding and forced diet changes among the things that can lead to food deprivation in overweight cats. Watch each cat's intake after any big household change; our guide to [feeding a new cat alongside resident cats](/blog/how-to-feed-a-new-cat-with-resident-cats) covers that period.
 
 ---
 
