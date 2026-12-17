@@ -108,7 +108,7 @@ export default function RootLayout({
             </div>
           </div>
         </footer>
-        <Support />
+        {/* <Support />  off until support emails are delivered (see api/support) */}
       </body>
     </html>
   );
