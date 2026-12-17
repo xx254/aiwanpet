@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Link from "next/link";
 import AnchorLink from "./AnchorLink";
+import Support from "./Support";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -107,6 +108,7 @@ export default function RootLayout({
             </div>
           </div>
         </footer>
+        <Support />
       </body>
     </html>
   );
