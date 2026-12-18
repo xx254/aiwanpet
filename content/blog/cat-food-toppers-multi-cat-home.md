@@ -47,7 +47,7 @@ VCA also suggests you ["try using a portion of your cat's regular food as treats
 
 Before you reach for a flavoured extra, try changing the temperature. Dr. Lisa Freeman of Tufts University describes a study of 32 older cats given the same canned food chilled, at room temperature and warmed. [As a group, the cats "preferred the room temperature food to the cold food, but preferred the warmed food most of all,"](https://sites.tufts.edu/petfoodology/2022/12/19/too-hot-too-cold-keeping-your-pets-food-temperature-just-right/) although some cats preferred it cold. She suggests experimenting to see which your cat likes.
 
-The study has limits. The author notes it tested only one wet food and was done in a research colony, so it should be repeated in pet cats. Her one safety point is worth repeating: test warmed food on your wrist first, so it is not hot enough to burn a cat's mouth.
+The study has limits. The author notes it tested only one wet food and was done in a research colony, so it should be repeated in pet cats. Her one safety point is worth repeating: [test warmed food on your wrist first](/blog/warm-cat-food-multi-cat-home), so it is not hot enough to burn a cat's mouth.
 
 Warming costs nothing and adds no calories, so it is a fair first step for a picky eater. If it helps, you may not need the topper at all. For more on fussy cats, see [picky eater cat in a multi-cat home](/blog/picky-eater-cat-multi-cat-home).
 

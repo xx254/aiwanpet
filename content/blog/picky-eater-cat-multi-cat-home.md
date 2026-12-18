@@ -52,7 +52,7 @@ PetMD's picky eater article offers several practical changes. None is a guarante
 
 ### Try warming it
 
-PetMD notes that fresh prey is warm, so some cats prefer food heated to around body temperature (it gives about 100 degrees Fahrenheit), or dry food moistened with warm water. It also says some cats prefer room temperature or cooler food, so watch what yours does. Warm wet food carefully and stir it so there are no hot spots.
+PetMD notes that fresh prey is warm, so some cats prefer food heated to around body temperature (it gives about 100 degrees Fahrenheit), or dry food moistened with warm water. It also says some cats prefer room temperature or cooler food, so watch what yours does. [Warm wet food carefully](/blog/warm-cat-food-multi-cat-home) and stir it so there are no hot spots.
 
 ### Change texture before you change brand
 
