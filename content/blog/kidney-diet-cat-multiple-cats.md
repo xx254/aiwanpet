@@ -106,7 +106,7 @@ Many veterinarians proactively recommend microchip feeders for cats with CKD in 
 Very important. CKD is progressive and dietary management is one of the most evidence-based interventions for slowing its progression. The fact that your cat does not appear immediately worse after eating regular food does not mean the damage is not occurring at the kidney level. Phosphorus restriction works over time, and so does dietary compliance failure.
 
 **Can I make homemade kidney diet food for my cat?**
-Homemade diets formulated by a board-certified veterinary nutritionist can work, but they require precise execution and supplementation. This is not something to do from an online recipe. If you are interested in this option, ask for a referral to a veterinary nutritionist.
+[Homemade diets formulated by a board-certified veterinary nutritionist](/blog/homemade-cat-food-multi-cat-home) can work, but they require precise execution and supplementation. This is not something to do from an online recipe. If you are interested in this option, ask for a referral to a veterinary nutritionist.
 
 **My CKD cat won't eat its prescription food. What should I do?**
 Talk to your vet. Options include trying different brands of prescription kidney food (palatability varies significantly), adding low-sodium broth or a small amount of palatable food [as a topper](/blog/cat-food-toppers-multi-cat-home), appetite stimulants, or for some cats in early CKD, a gradual transition approach.

@@ -41,7 +41,7 @@ In a multi-cat home, the extras are what travel. A sensible set of house rules:
 
 - **Treats and table food stay at 10% of the diet or less.** That is [the Tufts limit](https://vet.tufts.edu/specialty-services/cardiology/heartsmart/heart-disease-nutrition), and it applies to everything handed out by everyone.
 - **No deli meat or rotisserie chicken.** Tufts names both as foods to avoid.
-- **Home-cooked extras are not automatically safe.** VCA warns that [many human foods contain excess sodium](https://vcahospitals.com/know-your-pet/nutrition-for-cats-with-congestive-heart-failure).
+- **[Home-cooked extras are not automatically safe](/blog/homemade-cat-food-multi-cat-home).** VCA warns that [many human foods contain excess sodium](https://vcahospitals.com/know-your-pet/nutrition-for-cats-with-congestive-heart-failure).
 - **Skip raw meat diets.** Tufts [strongly recommends against them](https://vet.tufts.edu/specialty-services/cardiology/heartsmart/heart-disease-nutrition), particularly for pets with heart disease.
 - **One approved treat, in one labelled jar.** Ask your vet to name it, and make it the only treat anyone gives your heart cat.
 
